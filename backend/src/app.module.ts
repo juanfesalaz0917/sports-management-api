@@ -33,6 +33,7 @@ import { FasesFinalesModule } from './features/fases-finales/fases-finales.modul
 import { EscenariosTorneosModule } from './features/escenarios-torneos/escenarios-torneos.module';
 import { HabilidadesModule } from './features/habilidades/habilidades.module';
 import { MetodosPagoModule } from './features/metodos-pago/metodos-pago.module';
+import { ChatModule } from './features/chat/chat.module';
 
 @Module({
   imports: [
@@ -79,6 +80,7 @@ import { MetodosPagoModule } from './features/metodos-pago/metodos-pago.module';
     EscenariosTorneosModule,
     HabilidadesModule,
     MetodosPagoModule,
+    ChatModule,
   ],
   providers: [
     {
